@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+status.sqlite*
+reports/
+.env
+.tools/
+uv-install.sh
